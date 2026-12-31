@@ -1,15 +1,17 @@
-# SPT + Fika (Windows)
+# 🟣 SPT + Fika (Windows)
 
 **Required:** your own legitimate copy of Escape from Tarkov, EFT build `0.16.9.5.40743`, SPT `4.1.7` and Fika Core `2.4.7`. Don’t auto-update to a newer version.
 
-1. Install [SPT 4.1.7](https://github.com/SP-Tushonka/build/releases/tag/4.1.7) in a separate folder, following the official [4.1 installation guide](https://github.com/sp-tarkov/wiki/blob/main/SPT_41/Manual-Installation-Instructions_41.md). Keep your retail installation.
+1. Use the [official SPT Installer](https://sp-mod.com/installer/) and choose [SPT 4.1.7](https://github.com/SP-Tushonka/build/releases/tag/4.1.7) in a new empty folder. Keep your retail installation. If EFT build 40743 is unavailable, stop and ask the host.
 2. With SPT closed, extract [Fika 2.4.7](https://github.com/project-fika/Fika-Plugin/releases/tag/v2.4.7) into the folder containing `EscapeFromTarkov.exe`. Players do **not** need the separate Headless plugin.
-3. In SPT Launcher, enter the full join address supplied privately by the host, sign in or create your own profile, and select **Start Game**.
+3. Run SPT Launcher only (do not start a local SPT server). In the launcher, enter the full join address supplied privately by the host, sign in or create your own profile, and select **Start Game**.
 4. Check the menu shows Fika 2.4.7 and SPT 4.1.7. In the raid lobby select **Use Headless Host** when available.
 
-## AI mod pack (SPT 4.1.7)
+## 🟣 AI mod pack (SPT 4.1.7)
 
 Install this only if your host has confirmed the matching mod set.
+
+**Friends’ downloads:** [SPT mod downloads](https://downloads.nocturnus.io/spt/) (friends’ login required).
 
 1. Close the game and launcher, then back up your SPT folder.
 2. Download the same versions as the other players from the original authors:
