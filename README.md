@@ -24,4 +24,18 @@ Install this only if your host has confirmed the matching mod set.
 3. Merge only each archive’s `BepInEx` folder into the folder with `EscapeFromTarkov.exe`. Skip `SPT_Runtime`.
 4. Launch SPT as usual. Do not update mods without confirming compatibility with the host.
 
+## 🟣 What each mod does
+
+| Mod | What you’ll notice in raids |
+| --- | --- |
+| Fika Core | Play co-op with friends. The optional Headless host runs raid AI so the players’ PCs do less work. |
+| Questing Bots 1.2.0 | AI PMCs and player Scavs pursue objectives and travel around the map. Replacement PMCs can spawn as others die, but the raid has a finite population. |
+| SAIN 4.5.1 | More varied combat AI: bots have different personalities, react to sounds and visibility, use cover and coordinate. |
+| Looting Bots 1.8.1 | Bots collect actual loot from the ground, containers and bodies, and can upgrade their equipment. They may reach valuable loot before you. |
+| Waypoints 1.9.0 | Expanded bot navigation, so encounters can happen beyond the usual patrol areas. |
+| BigBrain 1.5.0 | AI framework used by other mods. It does not add enemies or change difficulty on its own. |
+| Questing Bots Fika Sync 1.2.0 | Keeps supported Questing Bots interactions and raid loading status synchronized across players. |
+
+Together, these mods make PvE raids feel more active and varied. Spawn counts, difficulty and loot behaviour depend on the host’s settings. Questing Bots and its Fika Sync add-on are host-side requirements when using Headless; follow the host’s confirmed player mod list.
+
 This is an installation guide for private games with friends, not a public server invitation or a copy of Tarkov. All game files and mods remain with their respective owners and authors.
